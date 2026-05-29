@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SistemaGestion\\SistemaGestion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC6BCC78-C7EE-4287-A69B-45C8D45E2930}|CapaPresentacion\\CapaPresentacion.csproj|c:\\sistemagestion\\sistemagestion\\capapresentacion\\frmlistaproductos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC6BCC78-C7EE-4287-A69B-45C8D45E2930}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmlistaproductos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC6BCC78-C7EE-4287-A69B-45C8D45E2930}|CapaPresentacion\\CapaPresentacion.csproj|c:\\sistemagestion\\sistemagestion\\capapresentacion\\frmlistaempleados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC6BCC78-C7EE-4287-A69B-45C8D45E2930}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmlistaempleados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC6BCC78-C7EE-4287-A69B-45C8D45E2930}|CapaPresentacion\\CapaPresentacion.csproj|c:\\sistemagestion\\sistemagestion\\capapresentacion\\frmlistaclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC6BCC78-C7EE-4287-A69B-45C8D45E2930}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmlistaclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{143949D1-CE76-4B18-B72D-AECF81145053}|CapaDatos\\CapaDatos.csproj|c:\\sistemagestion\\sistemagestion\\capadatos\\clsconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{143949D1-CE76-4B18-B72D-AECF81145053}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\clsconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmListaProductos.Designer.cs",
+              "DocumentMoniker": "C:\\SistemaGestion\\SistemaGestion\\CapaPresentacion\\FrmListaProductos.Designer.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmListaProductos.Designer.cs",
+              "ToolTip": "C:\\SistemaGestion\\SistemaGestion\\CapaPresentacion\\FrmListaProductos.Designer.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmListaProductos.Designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAewCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T02:55:51.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmListaEmpleados.Designer.cs",
+              "DocumentMoniker": "C:\\SistemaGestion\\SistemaGestion\\CapaPresentacion\\FrmListaEmpleados.Designer.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmListaEmpleados.Designer.cs",
+              "ToolTip": "C:\\SistemaGestion\\SistemaGestion\\CapaPresentacion\\FrmListaEmpleados.Designer.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmListaEmpleados.Designer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAewCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T02:55:36.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmListaClientes.Designer.cs",
+              "DocumentMoniker": "C:\\SistemaGestion\\SistemaGestion\\CapaPresentacion\\FrmListaClientes.Designer.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmListaClientes.Designer.cs",
+              "ToolTip": "C:\\SistemaGestion\\SistemaGestion\\CapaPresentacion\\FrmListaClientes.Designer.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmListaClientes.Designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAewB8AAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T02:53:47.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClsConexion.cs",
+              "DocumentMoniker": "C:\\SistemaGestion\\SistemaGestion\\CapaDatos\\ClsConexion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ClsConexion.cs",
+              "ToolTip": "C:\\SistemaGestion\\SistemaGestion\\CapaDatos\\ClsConexion.cs",
+              "RelativeToolTip": "CapaDatos\\ClsConexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T02:39:41.394Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 234,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 147,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

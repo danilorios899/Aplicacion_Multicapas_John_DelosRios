@@ -1,0 +1,16 @@
+C:\SistemaGestion\SistemaGestion\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+C:\SistemaGestion\SistemaGestion\CapaNegocio\obj\Debug\CapaNegocio.Properties.Resources.resources
+C:\SistemaGestion\SistemaGestion\CapaNegocio\obj\Debug\CapaNegocio.csproj.GenerateResource.cache
+C:\SistemaGestion\SistemaGestion\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaNegocio.dll.config
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaEntidades.dll
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaDatos.dll.config
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaEntidades.pdb
+C:\SistemaGestion\SistemaGestion\CapaNegocio\bin\Debug\CapaEntidades.dll.config
+C:\SistemaGestion\SistemaGestion\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+C:\SistemaGestion\SistemaGestion\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\SistemaGestion\SistemaGestion\CapaNegocio\obj\Debug\CapaNegocio.pdb

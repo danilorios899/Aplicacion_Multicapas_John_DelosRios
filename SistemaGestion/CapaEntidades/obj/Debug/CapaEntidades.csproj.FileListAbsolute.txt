@@ -1,0 +1,9 @@
+C:\SistemaGestion\SistemaGestion\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+C:\SistemaGestion\SistemaGestion\CapaEntidades\obj\Debug\CapaEntidades.Properties.Resources.resources
+C:\SistemaGestion\SistemaGestion\CapaEntidades\obj\Debug\CapaEntidades.csproj.GenerateResource.cache
+C:\SistemaGestion\SistemaGestion\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+C:\SistemaGestion\SistemaGestion\CapaEntidades\bin\Debug\CapaEntidades.dll.config
+C:\SistemaGestion\SistemaGestion\CapaEntidades\bin\Debug\CapaEntidades.dll
+C:\SistemaGestion\SistemaGestion\CapaEntidades\bin\Debug\CapaEntidades.pdb
+C:\SistemaGestion\SistemaGestion\CapaEntidades\obj\Debug\CapaEntidades.dll
+C:\SistemaGestion\SistemaGestion\CapaEntidades\obj\Debug\CapaEntidades.pdb

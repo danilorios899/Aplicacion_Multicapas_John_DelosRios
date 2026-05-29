@@ -1,0 +1,13 @@
+C:\SistemaGestion\SistemaGestion\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\SistemaGestion\SistemaGestion\CapaDatos\obj\Debug\CapaDatos.Properties.Resources.resources
+C:\SistemaGestion\SistemaGestion\CapaDatos\obj\Debug\CapaDatos.csproj.GenerateResource.cache
+C:\SistemaGestion\SistemaGestion\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\SistemaGestion\SistemaGestion\CapaDatos\bin\Debug\CapaDatos.dll.config
+C:\SistemaGestion\SistemaGestion\CapaDatos\bin\Debug\CapaDatos.dll
+C:\SistemaGestion\SistemaGestion\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\SistemaGestion\SistemaGestion\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\SistemaGestion\SistemaGestion\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\SistemaGestion\SistemaGestion\CapaDatos\bin\Debug\CapaEntidades.dll.config
+C:\SistemaGestion\SistemaGestion\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\SistemaGestion\SistemaGestion\CapaDatos\obj\Debug\CapaDatos.dll
+C:\SistemaGestion\SistemaGestion\CapaDatos\obj\Debug\CapaDatos.pdb
